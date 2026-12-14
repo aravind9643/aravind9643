@@ -15,7 +15,7 @@
 | [**Budgetly**](https://github.com/aravind9643/budgetly) | Shared budget tracker for groups — web, Android & iOS | Expo · TypeScript · Supabase | [Demo](https://budgetly-flax.vercel.app) |
 | [**Notes Explorer**](https://github.com/aravind9643/notes-explorer) | VS Code sidebar for notes: tasks, reminders, `[[links]]`, graph, boards, calendar | VS Code API · JavaScript | — |
 | [**OmniRoute Gateway Control**](https://github.com/aravind9643/omniroute-gateway-control) | Monitor an AI gateway from VS Code: quotas, health, cost analytics, MCP tools | VS Code API · TypeScript | — |
-| [**Wizard Chess 3D**](https://github.com/aravind9643/wizard-chess-3d) | 3D chess in the browser | JavaScript · WebGL | [Play](https://wizard-chess-3d-dusky.vercel.app) |
+| [**Arcadia**](https://github.com/aravind9643/Arcadia-Mini-Games) | Offline-ready PWA arcade of 27 mini games | React 19 · TypeScript · Vite | [Play](https://arcadia-mini-games.vercel.app) |
 | [**ToolBox Hub**](https://github.com/aravind9643/ToolBox-Hub) | Free online tools: QR, passwords, converters, image compressor | JavaScript | [Demo](https://tool-box-hub-nine.vercel.app) |
 
 ### 🛠️ Tech Stack
